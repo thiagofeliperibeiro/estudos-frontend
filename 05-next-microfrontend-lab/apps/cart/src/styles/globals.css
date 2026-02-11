@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container { padding: 1rem; }
+.cart {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #fff;
+  padding: 0.8rem;
+}
+.cart p { margin: 0 0 0.5rem; }

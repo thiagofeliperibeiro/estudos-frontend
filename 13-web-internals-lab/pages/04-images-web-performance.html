@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imagens e Performance</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <style>
+      .img-grid {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+      .img-box {
+        border: 1px solid #d7e2ef;
+        border-radius: 12px;
+        padding: 0.75rem;
+        background: #fff;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 8px;
+      }
+      .spacer {
+        height: 70vh;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel">
+        <h1>04. Imagens e Performance</h1>
+        <p>Compare peso/tempo e técnicas de carregamento de imagens na web.</p>
+
+        <div class="controls">
+          <button id="measure-images">Medir imagens</button>
+          <button id="clear-images-log">Limpar</button>
+        </div>
+        <pre id="images-log">Pronto para medir...</pre>
+
+        <div class="img-grid">
+          <article class="img-box">
+            <h2>tiny.svg</h2>
+            <img src="../assets/tiny.svg" width="320" height="200" alt="Exemplo de imagem pequena" />
+          </article>
+
+          <article class="img-box">
+            <h2>large.svg</h2>
+            <img src="../assets/large.svg" width="1200" height="800" alt="Exemplo de imagem maior" />
+          </article>
+        </div>
+
+        <p class="muted">Reserve tamanho com <code>width/height</code> para reduzir CLS.</p>
+
+        <div class="spacer"></div>
+
+        <article class="img-box">
+          <h2>Lazy Loading</h2>
+          <p>Imagem abaixo com <code>loading="lazy"</code>.</p>
+          <img loading="lazy" src="../assets/large.svg" width="1200" height="800" alt="Lazy image demo" />
+        </article>
+      </section>
+
+      <a class="back" href="../index.html">Voltar</a>
+    </main>
+
+    <script type="module" src="../scripts/images.js"></script>
+  </body>
+</html>

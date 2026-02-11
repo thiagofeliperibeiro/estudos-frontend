@@ -1,0 +1,14 @@
+{
+  "name": "node-bff",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "latest",
+    "fastify": "latest",
+    "zod": "latest"
+  }
+}

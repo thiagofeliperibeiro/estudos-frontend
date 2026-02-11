@@ -1,0 +1,5 @@
+{
+  "topic": "web-internals",
+  "description": "payload local para estudar fetch, cache e waterfall",
+  "items": ["dns", "tcp", "tls", "http", "render"]
+}

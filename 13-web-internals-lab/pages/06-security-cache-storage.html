@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seguranca, Cache e Storage</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel">
+        <h1>06. Seguranca, Cache e Storage</h1>
+        <p>Explore CORS, cookies, storage e estrategias de cache.</p>
+
+        <h2>Storage e Cookie</h2>
+        <div class="controls">
+          <button id="set-storage">Salvar dados</button>
+          <button id="read-storage">Ler dados</button>
+          <button id="clear-storage">Limpar storage</button>
+        </div>
+        <pre id="storage-log">Aguardando...</pre>
+
+        <h2>CORS - simulador de preflight</h2>
+        <div class="controls">
+          <label>
+            Metodo
+            <select id="cors-method">
+              <option>GET</option>
+              <option>POST</option>
+              <option>PUT</option>
+              <option>DELETE</option>
+            </select>
+          </label>
+
+          <label>
+            Content-Type
+            <select id="cors-content-type">
+              <option>text/plain</option>
+              <option>application/json</option>
+              <option>application/x-www-form-urlencoded</option>
+            </select>
+          </label>
+
+          <label>
+            <input id="cors-custom-header" type="checkbox" />
+            Tem header custom (ex: x-api-key)
+          </label>
+
+          <button id="analyze-cors">Analisar</button>
+        </div>
+
+        <pre id="cors-log">Configure e clique em analisar.</pre>
+      </section>
+
+      <a class="back" href="../index.html">Voltar</a>
+    </main>
+
+    <script type="module" src="../scripts/security-cache-storage.js"></script>
+  </body>
+</html>

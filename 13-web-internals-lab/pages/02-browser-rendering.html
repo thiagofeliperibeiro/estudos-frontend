@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Browser Rendering</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <style>
+      .boxes {
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        gap: 6px;
+      }
+      .box {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        background: #93c5fd;
+        border-radius: 6px;
+      }
+      .box.alt {
+        transform: scale(0.92);
+        background: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel">
+        <h1>02. Browser Rendering</h1>
+        <p>Compare layout thrashing vs atualizacao em lote.</p>
+
+        <div class="controls">
+          <button id="run-thrash">Rodar Layout Thrash</button>
+          <button id="run-batch">Rodar Atualizacao em Lote</button>
+          <button id="reset-boxes">Reset</button>
+        </div>
+
+        <pre id="render-log">Clique em um experimento.</pre>
+
+        <div id="boxes" class="boxes"></div>
+
+        <p class="muted">
+          Em DevTools > Performance, veja scripting/layout/paint em cada estrategia.
+        </p>
+      </section>
+      <a class="back" href="../index.html">Voltar</a>
+    </main>
+
+    <script type="module" src="../scripts/rendering.js"></script>
+  </body>
+</html>

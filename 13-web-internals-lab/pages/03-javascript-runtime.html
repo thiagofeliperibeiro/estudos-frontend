@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Runtime</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel">
+        <h1>03. JavaScript Runtime</h1>
+        <p>Entenda call stack, task queue e event loop.</p>
+
+        <div class="controls">
+          <button id="run-loop">Executar demo do event loop</button>
+          <button id="block-main">Bloquear main thread (800ms)</button>
+          <button id="clear-runtime">Limpar</button>
+        </div>
+
+        <pre id="runtime-log">Aguardando...</pre>
+      </section>
+
+      <a class="back" href="../index.html">Voltar</a>
+    </main>
+
+    <script type="module" src="../scripts/runtime.js"></script>
+  </body>
+</html>

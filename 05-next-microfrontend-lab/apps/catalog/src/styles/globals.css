@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container { padding: 1rem; }
+.list { display: grid; gap: 0.7rem; }
+.product {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #fff;
+  padding: 0.8rem;
+}
+.product h3 { margin: 0 0 0.4rem; }
+.product p { margin: 0 0 0.6rem; }
+.product button {
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  padding: 0.5rem 0.75rem;
+}

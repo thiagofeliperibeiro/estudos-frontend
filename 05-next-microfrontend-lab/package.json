@@ -1,0 +1,20 @@
+{
+  "name": "next-microfrontend-lab",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n host,catalog,cart -c blue,green,magenta \"npm run dev -w @mfe-lab/host\" \"npm run dev -w @mfe-lab/catalog\" \"npm run dev -w @mfe-lab/cart\"",
+    "build": "npm run build -ws --if-present",
+    "start": "concurrently -n host,catalog,cart -c blue,green,magenta \"npm run start -w @mfe-lab/host\" \"npm run start -w @mfe-lab/catalog\" \"npm run start -w @mfe-lab/cart\"",
+    "lint": "npm run lint -ws --if-present",
+    "typecheck": "npm run typecheck -ws --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "latest",
+    "typescript": "latest"
+  }
+}

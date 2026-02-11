@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Under the Hood</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel">
+        <h1>05. React Under the Hood</h1>
+        <p>
+          Mini runtime para visualizar conceito de Virtual DOM e reconciliacao (diff/update).
+        </p>
+
+        <div class="controls">
+          <button id="inc">Incrementar estado</button>
+          <button id="toggle">Alternar cor</button>
+          <button id="rerender">Re-render manual</button>
+        </div>
+
+        <div id="mini-react-root"></div>
+
+        <h2>Diff log</h2>
+        <pre id="mini-react-log">Aguardando interacoes...</pre>
+      </section>
+
+      <a class="back" href="../index.html">Voltar</a>
+    </main>
+
+    <script type="module" src="../scripts/mini-react.js"></script>
+  </body>
+</html>

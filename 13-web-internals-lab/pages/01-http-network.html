@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTTP e Rede</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel">
+        <h1>01. HTTP e Rede</h1>
+        <p>Observe request lifecycle, tempo de resposta e waterfall.</p>
+
+        <h2>Sequencia tipica</h2>
+        <ol>
+          <li>DNS Lookup</li>
+          <li>TCP Handshake</li>
+          <li>TLS Handshake (HTTPS)</li>
+          <li>HTTP Request/Response</li>
+          <li>Download + Parse</li>
+        </ol>
+
+        <div class="controls">
+          <button id="single-fetch">Fazer 1 fetch</button>
+          <button id="parallel-fetch">Fazer 5 fetches em paralelo</button>
+          <button id="clear-log">Limpar log</button>
+        </div>
+
+        <pre id="network-log">Aguardando experimento...</pre>
+
+        <p class="muted">
+          Abra DevTools > Network e compare <code>waterfall</code>, <code>TTFB</code> e concorrencia.
+        </p>
+      </section>
+
+      <a class="back" href="../index.html">Voltar</a>
+    </main>
+
+    <script type="module" src="../scripts/network.js"></script>
+  </body>
+</html>
